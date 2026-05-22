@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="p-5 mb-5 bg-dark rounded text-center">
+
+    <h1 class="display-4 fw-bold">
+        Production Studio
+    </h1>
+
+    <p class="lead">
+        Films, actors, and production updates.
+    </p>
+
+</div>
+
+<h2 class="mb-4">Featured Projects</h2>
+
+<div class="row">
+
+{% for project in projects %}
+
+<div class="col-md-4 mb-4">
+
+    <div class="card h-100">
+
+        <img src="{{ project.image }}"
+             class="card-img-top">
+
+        <div class="card-body">
+
+            <h5>{{ project.title }}</h5>
+
+            <p>{{ project.description }}</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

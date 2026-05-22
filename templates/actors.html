@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="mb-4">Actors</h1>
+
+<div class="row">
+
+{% for actor in actors %}
+
+<div class="col-md-3 mb-4">
+
+    <div class="card text-center h-100">
+
+        <img src="{{ actor.image }}"
+             class="card-img-top">
+
+        <div class="card-body">
+
+            <h5>{{ actor.name }}</h5>
+
+            <a href="/actor/{{ actor.id }}"
+               class="btn btn-warning">
+
+               Biography
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,19 @@
+body {
+    background-color: #111;
+    color: white;
+}
+
+.card {
+    background-color: #1c1c1c;
+    color: white;
+    border: none;
+}
+
+.navbar {
+    border-bottom: 1px solid #333;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
